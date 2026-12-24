@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "court-auction-notice-search": {
+      "commit": "8012c07d45412436a096b3a0a8130a73c1e223f8",
+      "computedHash": "648a0a393c9a2366ebc2bdd2a6d7dcd16f41af608544fe04def11d816f9eace5",
+      "skillPath": "court-auction-notice-search/SKILL.md",
+      "source": "NomaDamas/k-skill",
+      "sourceType": "github"
+    },
+    "daiso-product-search": {
+      "commit": "8012c07d45412436a096b3a0a8130a73c1e223f8",
+      "computedHash": "c0b22962bb2f56e343c68206742ad646fded8df205ac786bc1be7d1757d05eda",
+      "skillPath": "daiso-product-search/SKILL.md",
+      "source": "NomaDamas/k-skill",
+      "sourceType": "github"
+    },
+    "kakao-map": {
+      "commit": "8012c07d45412436a096b3a0a8130a73c1e223f8",
+      "computedHash": "b5a0379226128739110d538f0133f7945574a66e83bfe8dd8c38771b1b4c0a4b",
+      "skillPath": "kakao-map/SKILL.md",
+      "source": "NomaDamas/k-skill",
+      "sourceType": "github"
+    },
+    "naver-blog-research": {
+      "commit": "8012c07d45412436a096b3a0a8130a73c1e223f8",
+      "computedHash": "ad203678fdf4e398e4c21bdb9fbda5ecc846645ab11511d81eaf287014c9324f",
+      "skillPath": "naver-blog-research/SKILL.md",
+      "source": "NomaDamas/k-skill",
+      "sourceType": "github"
+    },
+    "naver-news-search": {
+      "commit": "8012c07d45412436a096b3a0a8130a73c1e223f8",
+      "computedHash": "7b00ed08026a26fde5b23d94f6f6b8d1e4180ec07f388c4b9fef9c786e433d9c",
+      "skillPath": "naver-news-search/SKILL.md",
+      "source": "NomaDamas/k-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

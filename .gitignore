@@ -1,0 +1,33 @@
+# API 키와 비밀값
+.env
+.env.*
+!.env.example
+
+# 설치·빌드 결과물 (빌드 결과에는 키가 들어갈 수 있음)
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.log
+
+# 개인 설정, 설치한 외부 스킬, 백업
+.claude/
+.agents/
+.codex/
+.vscode/
+.mcp.json
+backup/
+
+# 키가 코드에 직접 들어 있음
+kakaomap.html
+# 실제 부동산 주소가 담긴 경매 자료 (키도 포함)
+auction.html
+auction-data.json
+
+# 사용 권한을 확인하지 못한 사진·글꼴·블로그 수집 자료
+/images/
+korea_law/한국법령_블로그_응용_예시.html
+stock-lab/nouveau.woff2
+
+.DS_Store
+Thumbs.db

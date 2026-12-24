@@ -1,0 +1,22 @@
+# API 키
+.env
+.env.*
+!.env.example
+
+# 설치한 패키지 (npm install 로 다시 받음)
+node_modules/
+
+# 개인 설정과 백업
+.claude/
+backup/
+
+# 실행 중에 생기는 파일
+__pycache__/
+*.pyc
+*.log
+
+# 운영체제·편집기 파일
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

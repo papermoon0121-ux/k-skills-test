@@ -1,0 +1,12 @@
+# 인증키 설정, 수집 자료, 권리 미확인 이미지는 올리지 않는다
+.mcp.json
+.vscode/
+.claude/settings.local.json
+blog-posts.json
+naver-results.json
+blog-editor.html
+review*.json
+images/
+cardnews/
+*.backup.html
+__pycache__/
