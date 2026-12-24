@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOVIE LAB. | 불이 꺼지면, 무엇을 볼까</title>
+<meta name="description" content="오스카 작품상과 2026년 한국영화를 고른 영화 큐레이션">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://image.tmdb.org">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap top-row">
+    <a class="logo" href="#home">MOVIE LAB<span>.</span></a>
+    <nav id="menu" aria-label="주 메뉴">
+      <a href="#home">HOME</a>
+      <a href="#oscars">OSCARS</a>
+      <a href="#k-cinema">K-CINEMA</a>
+      <a href="#soundtrack">SOUNDTRACK</a>
+      <a href="#locations">FILM LOCATIONS</a>
+      <a href="chart.html">BOOKING CHART</a>
+    </nav>
+    <div class="tools">
+      <button type="button" class="icon" id="searchBtn" aria-label="영화 검색">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <button type="button" class="icon menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <figure class="hero-still">
+      <img id="heroImg" alt="">
+      <figcaption id="heroCredit"></figcaption>
+    </figure>
+    <div class="wrap hero-copy">
+      <p class="kicker rise">THE ART OF CINEMA</p>
+      <h1><span class="line"><span>불이 꺼지면,</span></span><span class="line"><span>무엇을 볼까.</span></span></h1>
+      <p class="lead rise">스크린 너머, 영화의 깊이를 만나다.</p>
+      <p class="beyond rise">Beyond the Screen.</p>
+      <a class="btn gold rise" href="#oscars">EXPLORE FILMS <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section id="oscars" class="wrap block">
+    <header class="section-head reveal">
+      <p class="kicker">01 — ACADEMY AWARDS</p>
+      <h2>오스카 작품상</h2>
+      <p class="muted">네 해의 수상작과, 아직 발표되지 않은 2027년 후보 전망을 나눠 담았습니다.</p>
+    </header>
+    <div class="filters" id="filters" role="group" aria-label="연도별 필터"></div>
+
+    <div class="group" id="winnersGroup">
+      <h3>수상작 <em>Best Picture Winners</em></h3>
+      <div class="grid" id="winners"></div>
+    </div>
+
+    <div class="group nominees" id="nomineesGroup">
+      <h3>2027년 작품상 예상 후보 <em>Predictions, not official nominees</em></h3>
+      <p class="muted">제99회 공식 후보는 아직 발표되지 않았습니다(2027년 1월 21일 발표 예정). 아래 작품은 2026년 12월 기준 매체 전망(<a href="https://outnow.ch/en/News/2026/11/29/Oscar-Predictions-2027-These-Films-and-Stars-Are-Vying-for-the-Academy-Awards">outnow.ch, 11월 29일</a>)입니다.</p>
+      <div class="grid" id="contenders"></div>
+      <h4>앞으로 극장에서 만날 예상 후보</h4>
+      <div class="grid" id="upcoming"></div>
+    </div>
+
+    <div class="rules reveal">
+      <div><h4>후보가 되기 위한 자격</h4><ul>
+        <li>2026년에 미국 6개 대도시권 중 한 곳에서 7일 이상 극장 상영</li>
+        <li>미국 상위 50개 시장 중 10곳에서 7일 추가 상영(개봉 45일 이내)</li>
+        <li>아카데미 포용성 기준 4개 중 2개 이상 충족</li>
+      </ul></div>
+      <div><h4>선정 방식</h4><ul>
+        <li>아카데미 회원이 선호 순위를 매겨 투표하고 10편을 후보로 선정</li>
+        <li>수상작도 후보 10편의 순위를 매기는 선호투표로 결정</li>
+        <li>후보 투표 2027년 1월 11~15일, 시상식 3월 14일</li>
+      </ul></div>
+      <div><h4>예상 후보의 근거</h4><ul>
+        <li>비평가협회 등 앞선 시상식의 수상 성적</li>
+        <li>AFI 올해의 영화 같은 연말 선정 목록</li>
+        <li>매체 전망과 예측 시장의 순위(공식 지표는 아님)</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="k-cinema" class="korean block">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="kicker">02 — KOREAN BOX OFFICE</p>
+        <h2>한국 관객이 선택한 영화</h2>
+        <p class="muted" id="until">영화진흥위원회 주간 박스오피스를 모으는 중입니다. 처음 한 번은 몇 초 걸립니다.</p>
+      </header>
+      <ol id="korean"></ol>
+    </div>
+  </section>
+
+  <section id="soundtrack" class="wrap block">
+    <header class="section-head reveal">
+      <p class="kicker">03 — SOUND OF CINEMA</p>
+      <h2>영화가 남긴 선율</h2>
+      <p class="muted">한 영화에 한 곡씩 골랐습니다. 앨범 표지와 감상 링크는 Apple Music 제공입니다.</p>
+    </header>
+    <div class="records" id="records"></div>
+  </section>
+
+  <section id="locations" class="wrap block">
+    <header class="section-head reveal">
+      <p class="kicker">04 — BEYOND THE SCENE</p>
+      <h2>영화 속 그곳</h2>
+      <p class="muted">2026년 한국영화 TOP 5의 촬영지입니다. 사용할 수 있는 사진을 찾지 못한 곳은 이름만 싣습니다.</p>
+    </header>
+    <div class="places" id="places"></div>
+  </section>
+</main>
+
+<footer class="credits">
+  <div class="wrap">
+    <p class="logo">MOVIE LAB<span>.</span></p>
+    <p class="serif">Every film leaves something behind.</p>
+    <p>모든 영화는 무언가를 남긴다.</p>
+    <dl>
+      <dt>Film data, stills and posters</dt>
+      <dd>TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</dd>
+      <dt>Box office</dt>
+      <dd>영화진흥위원회 영화관입장권통합전산망(KOFIC · KOBIS)</dd>
+      <dt>Album artwork and links</dt>
+      <dd>Apple Music (iTunes Search API)</dd>
+      <dt>Location photographs</dt>
+      <dd>Wikimedia Commons, 각 사진에 저작자와 라이선스 표시</dd>
+      <dt>Where to watch</dt>
+      <dd>2026년 12월 24일 확인 내용과 TMDB가 제공하는 JustWatch 데이터</dd>
+      <dt>Rights</dt>
+      <dd>포스터·스틸컷·앨범 표지의 저작권은 각 제작·배급·음반사에 있습니다. 줄거리 요약, 주제곡, 촬영지, 흥행 이유는 2026년 12월 24일에 정리했습니다.</dd>
+    </dl>
+  </div>
+</footer>
+
+<dialog id="detail" aria-labelledby="dTitle"></dialog>
+<dialog id="search" aria-label="영화 검색">
+  <form method="dialog"><button class="btn small">닫기</button></form>
+  <label for="q">영화 검색</label>
+  <input id="q" type="search" autocomplete="off" placeholder="제목, 감독, 배우">
+  <ul id="results" aria-live="polite"></ul>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
